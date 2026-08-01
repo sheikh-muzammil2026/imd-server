@@ -25,7 +25,7 @@ async function run() {
     try {
         // ডাটাবেজ কানেকশন
         await client.connect();
-        const database = client.db("aimhabiganj");
+        const database = client.db("imadrasah");
 
         // কালেকশনসমূহ
         const admissionCollection = database.collection("admissions");
@@ -856,7 +856,7 @@ async function run() {
 
         // মূল রুট
         app.get('/', (req, res) => {
-            res.send('As-Salam Madrasah Server is Running!');
+            res.send('Server is Running!');
         });
 
         console.log("MongoDB-র সাথে সফলভাবে কানেক্টেড হয়েছে! 🚀");
